@@ -1,0 +1,107 @@
+@media print {
+    body {
+        background: white !important;
+        background-image: none !important;
+        color: black !important;
+    }
+
+    body::before,
+    .card::before {
+        display: none !important;
+    }
+
+    .container {
+        padding: 0 !important;
+        max-width: 100% !important;
+    }
+
+    .section {
+        margin-bottom: 2rem !important;
+        break-inside: avoid;
+    }
+
+    .card {
+        background: none !important;
+        backdrop-filter: none !important;
+        border: none !important;
+        box-shadow: none !important;
+        padding: 0 !important;
+        margin-bottom: 1rem !important;
+        color: black !important;
+    }
+
+    h1 {
+        font-size: 2.5rem !important;
+        background: none !important;
+        -webkit-text-fill-color: black !important;
+        filter: none !important;
+        color: black !important;
+    }
+
+    h2 {
+        font-size: 1.5rem !important;
+        color: black !important;
+        border-bottom: 2px solid #333;
+        padding-bottom: 0.25rem;
+        margin-bottom: 1rem !important;
+    }
+
+    h2::after {
+        display: none !important;
+    }
+
+    h3 {
+        color: #333 !important;
+        background: none !important;
+        -webkit-text-fill-color: black !important;
+    }
+
+    p,
+    li,
+    span,
+    div {
+        color: #333 !important;
+    }
+
+    .contact-row {
+        gap: 1rem !important;
+        justify-content: flex-start !important;
+        font-size: 0.9rem !important;
+    }
+
+    .contact-item svg {
+        color: #333 !important;
+        filter: none !important;
+    }
+
+    a {
+        color: #000 !important;
+        text-decoration: none !important;
+    }
+
+    /* Hide elements not needed for print */
+    .download-btn,
+    .tts-wrapper button {
+        display: none !important;
+    }
+
+    /* Adjust tag styles */
+    .tag {
+        background: #eee !important;
+        border: 1px solid #ccc !important;
+        color: #333 !important;
+        box-shadow: none !important;
+    }
+
+    /* Ensure links are readable */
+    a[href^="http"]::after {
+        content: " (" attr(href) ")";
+        font-size: 0.8em;
+        color: #666;
+    }
+
+    /* Hide specific links that don't make sense on paper */
+    a[href^="https://calendly.com"] {
+        display: none !important;
+    }
+}
